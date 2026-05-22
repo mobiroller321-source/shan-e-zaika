@@ -1,0 +1,3 @@
+.github/
+  workflows/
+    build-exe.yml   ← Yeh file upload karo
